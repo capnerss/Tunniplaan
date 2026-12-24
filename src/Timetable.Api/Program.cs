@@ -25,6 +25,14 @@ builder.Services.AddScoped<TimetableService>();
 
 var app = builder.Build();
 
+// Seed initial data in Development if DB is empty
+if (app.Environment.IsDevelopment())
+{
+    using var scope = app.Services.CreateScope();
+    var dbContext = scope.ServiceProvider.GetRequiredService<TimetableDbContext>();
+    await DbInitializer.SeedAsync(dbContext);
+}
+
 if (app.Environment.IsDevelopment())
 {
     app.UseSwagger();
