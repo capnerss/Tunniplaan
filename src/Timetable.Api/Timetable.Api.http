@@ -1,0 +1,11 @@
+@Timetable.Api_HostAddress = http://localhost:5269
+
+GET {{Timetable.Api_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{Timetable.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

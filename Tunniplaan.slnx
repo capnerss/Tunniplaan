@@ -1,3 +1,12 @@
 <Solution>
-  <Project Path="Tunniplaan/Tunniplaan.csproj" />
+  <Folder Name="/src/">
+    <Project Path="src/Timetable.Api/Timetable.Api.csproj" />
+    <Project Path="src/Timetable.Application/Timetable.Application.csproj" />
+    <Project Path="src/Timetable.Domain/Timetable.Domain.csproj" />
+    <Project Path="src/Timetable.Infrastructure/Timetable.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Timetable.Application.Tests/Timetable.Application.Tests.csproj" />
+    <Project Path="tests/Timetable.Domain.Tests/Timetable.Domain.Tests.csproj" />
+  </Folder>
 </Solution>
